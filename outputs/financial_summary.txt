@@ -1,0 +1,48 @@
+
+PERSONAL EXPENSE TRACKER REPORT
+Generated on: 2026-05-09 16:23:26.869067
+
+=============================
+FINANCIAL OVERVIEW
+=============================
+Total Spending: 522809
+Average Spending: 2614.04
+
+=============================
+KEY INSIGHTS
+=============================
+Top Spending Category: Health
+Highest Spending Month: 5
+
+=============================
+CATEGORY BREAKDOWN
+=============================
+Category
+Health           101555
+Shopping          87879
+Bills             87112
+Travel            72000
+Food              66465
+Rent              59138
+Entertainment     48660
+
+=============================
+MONTHLY BREAKDOWN
+=============================
+Month
+1    85430
+2    78892
+3    71250
+4    87872
+5    91401
+6    58982
+7    48982
+
+=============================
+PAYMENT METHOD BREAKDOWN
+=============================
+Payment_Method
+Card           89201
+Cash          140548
+NetBanking    153601
+UPI           139459
