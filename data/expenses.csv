@@ -1,0 +1,201 @@
+Date,Category,Amount,Payment_Method,Description
+2025-01-01,Health,1647,Cash,Lunch
+2025-01-02,Shopping,3110,NetBanking,Lunch
+2025-01-03,Bills,2743,Cash,Lunch
+2025-01-04,Health,4941,NetBanking,Medicine
+2025-01-05,Rent,3677,NetBanking,Lunch
+2025-01-06,Bills,1413,UPI,Dinner
+2025-01-07,Bills,2031,NetBanking,Breakfast
+2025-01-08,Health,1713,UPI,Rent payment
+2025-01-09,Travel,1579,NetBanking,Shopping
+2025-01-10,Rent,2088,Card,Lunch
+2025-01-11,Health,3352,Card,Movie
+2025-01-12,Rent,2287,Card,Lunch
+2025-01-13,Rent,1356,NetBanking,Movie
+2025-01-14,Bills,4079,UPI,Dinner
+2025-01-15,Shopping,2725,UPI,Movie
+2025-01-16,Rent,1332,NetBanking,Shopping
+2025-01-17,Entertainment,759,Card,Breakfast
+2025-01-18,Bills,4794,Card,Movie
+2025-01-19,Travel,4463,UPI,Movie
+2025-01-20,Shopping,3798,Card,Breakfast
+2025-01-21,Entertainment,4829,Cash,Shopping
+2025-01-22,Entertainment,713,UPI,Lunch
+2025-01-23,Travel,2048,Card,Movie
+2025-01-24,Shopping,3495,UPI,Breakfast
+2025-01-25,Bills,3793,Cash,Dinner
+2025-01-26,Food,1545,UPI,Breakfast
+2025-01-27,Shopping,3354,UPI,Dinner
+2025-01-28,Travel,3813,UPI,Shopping
+2025-01-29,Entertainment,1903,UPI,Lunch
+2025-01-30,Bills,4709,Cash,Breakfast
+2025-01-31,Shopping,1341,NetBanking,Rent payment
+2025-02-01,Food,3631,UPI,Rent payment
+2025-02-02,Food,3507,UPI,Medicine
+2025-02-03,Rent,1686,Card,Movie
+2025-02-04,Rent,3746,UPI,Shopping
+2025-02-05,Health,3049,Card,Breakfast
+2025-02-06,Travel,3202,NetBanking,Rent payment
+2025-02-07,Shopping,748,Cash,Movie
+2025-02-08,Shopping,2210,Cash,Rent payment
+2025-02-09,Health,4147,NetBanking,Breakfast
+2025-02-10,Entertainment,4787,Cash,Dinner
+2025-02-11,Entertainment,904,NetBanking,Breakfast
+2025-02-12,Health,3524,NetBanking,Medicine
+2025-02-13,Entertainment,1757,NetBanking,Breakfast
+2025-02-14,Rent,2827,Cash,Breakfast
+2025-02-15,Shopping,1783,Card,Medicine
+2025-02-16,Health,4981,NetBanking,Shopping
+2025-02-17,Shopping,3560,UPI,Breakfast
+2025-02-18,Food,252,Cash,Medicine
+2025-02-19,Rent,3305,NetBanking,Movie
+2025-02-20,Bills,4268,NetBanking,Dinner
+2025-02-21,Rent,4546,UPI,Dinner
+2025-02-22,Health,816,Card,Breakfast
+2025-02-23,Bills,4439,Card,Shopping
+2025-02-24,Food,2377,Card,Shopping
+2025-02-25,Health,2981,NetBanking,Movie
+2025-02-26,Travel,247,NetBanking,Breakfast
+2025-02-27,Shopping,1980,NetBanking,Dinner
+2025-02-28,Food,3632,Cash,Shopping
+2025-03-01,Shopping,658,UPI,Breakfast
+2025-03-02,Entertainment,3322,NetBanking,Rent payment
+2025-03-03,Travel,1197,UPI,Shopping
+2025-03-04,Travel,4332,UPI,Medicine
+2025-03-05,Food,3447,Card,Rent payment
+2025-03-06,Travel,2561,Cash,Shopping
+2025-03-07,Bills,1844,NetBanking,Dinner
+2025-03-08,Travel,709,Card,Lunch
+2025-03-09,Shopping,2861,Card,Rent payment
+2025-03-10,Shopping,1419,NetBanking,Movie
+2025-03-11,Health,2036,UPI,Movie
+2025-03-12,Shopping,196,Card,Dinner
+2025-03-13,Health,3269,UPI,Shopping
+2025-03-14,Shopping,2961,Cash,Breakfast
+2025-03-15,Bills,1784,UPI,Shopping
+2025-03-16,Health,1893,Cash,Dinner
+2025-03-17,Rent,538,UPI,Movie
+2025-03-18,Entertainment,3026,Card,Shopping
+2025-03-19,Food,2009,Card,Movie
+2025-03-20,Shopping,2435,Cash,Rent payment
+2025-03-21,Travel,2969,NetBanking,Breakfast
+2025-03-22,Shopping,4786,Cash,Rent payment
+2025-03-23,Travel,1852,Cash,Movie
+2025-03-24,Entertainment,4111,UPI,Movie
+2025-03-25,Entertainment,3419,UPI,Lunch
+2025-03-26,Entertainment,312,Cash,Lunch
+2025-03-27,Travel,673,Card,Rent payment
+2025-03-28,Shopping,1066,UPI,Medicine
+2025-03-29,Entertainment,3693,NetBanking,Rent payment
+2025-03-30,Bills,2099,UPI,Lunch
+2025-03-31,Health,3773,UPI,Movie
+2025-04-01,Travel,4598,NetBanking,Dinner
+2025-04-02,Travel,3158,Cash,Rent payment
+2025-04-03,Shopping,4140,NetBanking,Movie
+2025-04-04,Travel,2106,Cash,Dinner
+2025-04-05,Travel,3220,Cash,Dinner
+2025-04-06,Entertainment,1732,Cash,Lunch
+2025-04-07,Shopping,2305,NetBanking,Rent payment
+2025-04-08,Entertainment,1204,Cash,Shopping
+2025-04-09,Health,4549,Card,Breakfast
+2025-04-10,Health,3241,NetBanking,Lunch
+2025-04-11,Entertainment,1746,Card,Lunch
+2025-04-12,Health,4041,Cash,Shopping
+2025-04-13,Shopping,4773,UPI,Breakfast
+2025-04-14,Food,4732,Cash,Movie
+2025-04-15,Entertainment,1698,Card,Medicine
+2025-04-16,Bills,1495,Card,Rent payment
+2025-04-17,Bills,4249,NetBanking,Medicine
+2025-04-18,Travel,3973,UPI,Movie
+2025-04-19,Health,303,NetBanking,Lunch
+2025-04-20,Bills,3233,Card,Breakfast
+2025-04-21,Travel,2607,Cash,Lunch
+2025-04-22,Food,148,UPI,Dinner
+2025-04-23,Shopping,2250,Cash,Lunch
+2025-04-24,Shopping,3011,Cash,Lunch
+2025-04-25,Shopping,4483,UPI,Movie
+2025-04-26,Bills,3827,NetBanking,Movie
+2025-04-27,Food,2919,Cash,Movie
+2025-04-28,Bills,3284,Card,Medicine
+2025-04-29,Health,3841,Cash,Dinner
+2025-04-30,Bills,1006,UPI,Movie
+2025-05-01,Food,4117,UPI,Breakfast
+2025-05-02,Food,210,UPI,Medicine
+2025-05-03,Health,4543,NetBanking,Shopping
+2025-05-04,Food,1350,Cash,Breakfast
+2025-05-05,Food,4961,NetBanking,Rent payment
+2025-05-06,Shopping,4037,NetBanking,Rent payment
+2025-05-07,Health,1577,UPI,Breakfast
+2025-05-08,Rent,1268,UPI,Movie
+2025-05-09,Rent,4546,NetBanking,Shopping
+2025-05-10,Food,4785,Cash,Shopping
+2025-05-11,Rent,3154,Card,Medicine
+2025-05-12,Rent,2785,NetBanking,Shopping
+2025-05-13,Food,4605,Cash,Rent payment
+2025-05-14,Rent,1004,UPI,Dinner
+2025-05-15,Bills,4615,UPI,Movie
+2025-05-16,Travel,3496,Cash,Shopping
+2025-05-17,Health,1095,Card,Medicine
+2025-05-18,Travel,1743,UPI,Rent payment
+2025-05-19,Food,3486,UPI,Dinner
+2025-05-20,Shopping,612,UPI,Lunch
+2025-05-21,Health,2535,Cash,Lunch
+2025-05-22,Food,3404,NetBanking,Dinner
+2025-05-23,Shopping,275,UPI,Rent payment
+2025-05-24,Travel,4943,NetBanking,Medicine
+2025-05-25,Food,1009,Card,Dinner
+2025-05-26,Health,4598,UPI,Movie
+2025-05-27,Health,3117,UPI,Movie
+2025-05-28,Entertainment,865,Card,Lunch
+2025-05-29,Bills,4804,UPI,Shopping
+2025-05-30,Rent,4692,NetBanking,Medicine
+2025-05-31,Shopping,3170,Cash,Lunch
+2025-06-01,Entertainment,66,NetBanking,Shopping
+2025-06-02,Rent,1293,Cash,Shopping
+2025-06-03,Rent,2255,Cash,Movie
+2025-06-04,Food,2574,NetBanking,Rent payment
+2025-06-05,Rent,1119,NetBanking,Breakfast
+2025-06-06,Bills,3494,NetBanking,Rent payment
+2025-06-07,Health,2615,NetBanking,Breakfast
+2025-06-08,Entertainment,1110,Card,Dinner
+2025-06-09,Rent,2377,UPI,Movie
+2025-06-10,Food,3470,Cash,Shopping
+2025-06-11,Bills,351,NetBanking,Medicine
+2025-06-12,Travel,4326,NetBanking,Breakfast
+2025-06-13,Health,656,NetBanking,Rent payment
+2025-06-14,Health,3220,Card,Shopping
+2025-06-15,Entertainment,749,NetBanking,Breakfast
+2025-06-16,Health,1189,NetBanking,Breakfast
+2025-06-17,Rent,240,NetBanking,Breakfast
+2025-06-18,Food,2350,UPI,Medicine
+2025-06-19,Health,1030,Card,Movie
+2025-06-20,Health,3025,NetBanking,Medicine
+2025-06-21,Travel,1234,Cash,Lunch
+2025-06-22,Travel,3377,Cash,Shopping
+2025-06-23,Shopping,3444,Cash,Movie
+2025-06-24,Bills,177,Card,Movie
+2025-06-25,Rent,2115,Card,Movie
+2025-06-26,Health,1866,Cash,Rent payment
+2025-06-27,Health,619,NetBanking,Movie
+2025-06-28,Food,1945,Card,Medicine
+2025-06-29,Shopping,2783,Cash,Movie
+2025-06-30,Bills,3913,Cash,Dinner
+2025-07-01,Shopping,4771,NetBanking,Shopping
+2025-07-02,Entertainment,4064,UPI,Movie
+2025-07-03,Bills,2951,Card,Shopping
+2025-07-04,Health,1736,NetBanking,Dinner
+2025-07-05,Health,3059,Cash,Dinner
+2025-07-06,Bills,204,Cash,Shopping
+2025-07-07,Health,2587,NetBanking,Breakfast
+2025-07-08,Rent,1459,Card,Lunch
+2025-07-09,Bills,4107,UPI,Rent payment
+2025-07-10,Shopping,834,UPI,Breakfast
+2025-07-11,Bills,3225,Cash,Breakfast
+2025-07-12,Health,4391,Card,Medicine
+2025-07-13,Rent,2856,UPI,Rent payment
+2025-07-14,Rent,587,Card,Rent payment
+2025-07-15,Entertainment,1891,Card,Breakfast
+2025-07-16,Shopping,2505,Cash,Movie
+2025-07-17,Travel,574,UPI,Medicine
+2025-07-18,Travel,3000,NetBanking,Medicine
+2025-07-19,Bills,4181,Cash,Dinner
